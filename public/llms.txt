@@ -1,0 +1,59 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Dive into 1000 free games to play right now! Enjoy PBS kids games, epic 2 player games, and endless fun. No downloads, no limits—just pure gaming action.
+
+### Games
+https://example.com/games
+Browse hundreds of PBS kids games, thrilling 2 player games, and more. Discover your next favorite game from our massive library of free-to-play titles today.
+
+### About
+https://example.com/about
+Learn how poop became the ultimate destination for free gaming. We&#39;re passionate about delivering 1000 free games to play for gamers of all ages and styles.
+
+### Contact
+https://example.com/contact
+Have questions about our games or need help? Reach out to the poop team today. We&#39;re here to ensure your gaming experience is smooth and unforgettable.
+
+### Products
+https://example.com/products
+Our Products - poop
+
+### Product Detail
+https://example.com/product/:slug
+Product Details - poop
+
+### Category
+https://example.com/category/:slug
+Products - poop
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
